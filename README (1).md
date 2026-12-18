@@ -146,7 +146,7 @@ Pada tab **Confirm**, centang **Start after created**, lalu klik **Finish**.
 
 
 
-!\[SS-01](Images/SS-01.png)
+![Screenshot SS-01](./Images/SS-01.png)
 
 **3. Masuk dan cek container.** Buka **CT100 → Console**, login sebagai `root` dengan password yang dibuat di wizard, lalu:
 
@@ -162,7 +162,7 @@ Catat IP container (contoh dalam dokumen ini: `192.168.206.138`). IP ini dipakai
 
 
 
-!\[SS-02](Images/SS-02.png)
+![Screenshot SS-02](./Images/SS-02.png)
 
 > \\\\\\\*\\\\\\\*Catatan.\\\\\\\*\\\\\\\* IP dari DHCP bisa berubah. Kalau IP container berubah, `BASE\\\\\\\_URL` di `config.php` harus ikut diganti (lihat \\\\\\\[Troubleshooting](#7-troubleshooting)).
 
@@ -206,7 +206,7 @@ curl  fileinfo  gd  json  mbstring  mysqli  mysqlnd  openssl  PDO  pdo\\\\\\\_my
 
 
 
-!\[SS-03](Images/SS-03.png)
+![Screenshot SS-03](./Images/SS-03.png)
 
 ### 5.4 Menjalankan Service dan Mengamankan MariaDB
 
@@ -232,7 +232,7 @@ Ketiga service harus berstatus `active (running)`. Jawaban untuk `mysql\\\\\\\_s
 
 
 
-!\[SS-04](Images/SS-04.png)
+![Screenshot SS-04](./Images/SS-04.png)
 
 ### 5.5 Membuat Database dan User
 
@@ -384,13 +384,13 @@ Simpan dokter terlebih dahulu, lalu cek bahwa jam kerja tersimpan. Pada sebagian
 
 **1. Booking sebagai pasien.** Buka `http://192.168.206.138/ea` di jendela Incognito, lalu: pilih layanan → pilih dokter → pilih tanggal dan jam → isi data pasien → konfirmasi.
 
-!\[SS-05](Images/SS-05.png)
+![Screenshot SS-05](./Images/SS-05.png)
 
 
 
 
 
-!\[SS-06](Images/SS-06.png)
+![Screenshot SS-06](./Images/SS-06.png)
 
 **2. Cek di dashboard admin.** Menu **Calendar** menampilkan janji tadi pada tanggal dan jam yang dipilih. Menu **Customers** menampilkan nama pasien secara otomatis.
 
@@ -398,7 +398,7 @@ Simpan dokter terlebih dahulu, lalu cek bahwa jam kerja tersimpan. Pada sebagian
 
 
 
-!\[SS-07](Images/SS-07.png)
+![Screenshot SS-07](./Images/SS-07.png)
 
 **3. Login sebagai dokter.** Buka jendela Incognito, login ke halaman backend dengan akun dokter (misalnya `drrina`). Kalendernya hanya menampilkan janji milik dokter tersebut, sedangkan admin melihat semuanya.
 
@@ -415,7 +415,7 @@ Tabel janji umumnya bernama `ea\\\\\\\_appointments`. Kalau namanya berbeda, pak
 
 
 
-!\[SS-08](Images/SS-08.png)
+![Screenshot SS-08](./Images/SS-08.png)
 
 \---
 
